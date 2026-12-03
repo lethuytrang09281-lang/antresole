@@ -17,6 +17,7 @@ export function SiteHeader() {
       <nav aria-label="Основная навигация">
         <Link href="/#projects">Проекты</Link>
         <Link href="/#studio">Студия</Link>
+        <Link href="/#services">Услуги</Link>
       </nav>
     </header>
   );

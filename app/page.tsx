@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowIcon } from "./components/ArrowIcon";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
+import { StudioPackages } from "./components/StudioPackages";
 
 export const metadata: Metadata = {
   title: "Antresole — design & architecture studio",
@@ -86,6 +87,8 @@ export default function Home() {
             </dl>
           </div>
         </section>
+
+        <StudioPackages />
 
         <section className="project-index" id="projects" aria-labelledby="projects-title">
           <div className="project-index__head">
