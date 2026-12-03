@@ -26,7 +26,7 @@ export default function BaltiyskiyProject() {
             sizes="100vw"
           />
           <div className="case-cover__shade" />
-          <Link href="/" className="case-cover__back"><ArrowIcon direction="back" /> Все проекты</Link>
+          <Link href="/#projects" className="case-cover__back"><ArrowIcon direction="back" /> Все проекты</Link>
           <div className="case-cover__meta"><span>Жилой интерьер</span><span>99 м²</span><span>2022</span></div>
           <h1 id="case-title">Балтийский<br />99</h1>
           <p>
@@ -34,17 +34,26 @@ export default function BaltiyskiyProject() {
           </p>
         </section>
 
-        <section className="case-statement" aria-label="О проекте">
+        <section className="planning" aria-labelledby="planning-title">
+          <h2 id="planning-title">Кухня, гостиная<br />и лоджия</h2>
           <p>
-            Общее пространство кухни и гостиной собрано вокруг длинных горизонталей,
-            мягкого дневного света и выхода на лоджию. В приватных комнатах та же
-            сдержанная палитра меняет характер через дерево, текстиль и цветовые акценты.
+            План связывает кухню, столовую и гостиную с выходом на лоджию.
+            На визуализации из гостиной видны обеденная зона и остекление лоджии.
+            Спальня, детская и зоны хранения остаются отдельными.
           </p>
-          <dl>
-            <div><dt>Статус</dt><dd>Визуализации</dd></div>
-            <div><dt>Тип</dt><dd>Жилой интерьер</dd></div>
-          </dl>
-          <span className="case-statement__index">01<small>/01</small></span>
+          <figure className="planning__sheet">
+            <Image src="/images/baltiyskiy/plan.webp" alt="Финальное планировочное решение квартиры 99 квадратных метров" width="2000" height="1188" loading="lazy" sizes="(max-width: 820px) 100vw, 50vw" />
+            <figcaption>
+              <span>Планировка / 07.07.2022</span>
+              <a className="document-open" href="/images/baltiyskiy/plan.webp" target="_blank" rel="noreferrer">
+                Открыть план крупно <ArrowIcon direction="diagonal" />
+              </a>
+            </figcaption>
+          </figure>
+          <figure className="planning__view">
+            <Image src="/images/baltiyskiy/living-hero.webp" alt="Вид из гостиной на обеденную зону и остекление лоджии" width="2200" height="1238" loading="lazy" sizes="(max-width: 820px) 100vw, 50vw" />
+            <figcaption>Гостиная / визуализация</figcaption>
+          </figure>
         </section>
 
         <section className="gallery" aria-label="Визуализации проекта">
@@ -72,25 +81,6 @@ export default function BaltiyskiyProject() {
           </figure>
         </section>
 
-        <section className="planning" aria-labelledby="planning-title">
-          <div className="planning__copy">
-            <h2 id="planning-title">Планировочное<br />решение</h2>
-            <p>
-              План связывает кухню, столовую, гостиную и лоджию в единый дневной маршрут,
-              сохраняя отдельные приватные комнаты и функциональные зоны хранения.
-            </p>
-          </div>
-          <figure className="planning__sheet">
-            <a href="/images/baltiyskiy/plan.webp" target="_blank" rel="noreferrer">
-              <Image src="/images/baltiyskiy/plan.webp" alt="Финальное планировочное решение квартиры 99 квадратных метров" width="2000" height="1188" loading="lazy" sizes="100vw" />
-            </a>
-            <figcaption>Финальный вариант / 07.07.2022</figcaption>
-            <a className="document-open" href="/images/baltiyskiy/plan.webp" target="_blank" rel="noreferrer">
-              Открыть план крупно <ArrowIcon direction="diagonal" />
-            </a>
-          </figure>
-        </section>
-
         <section className="evidence" aria-labelledby="evidence-title">
           <div className="evidence__copy">
             <h2 id="evidence-title">Чертёж /<br />пространство</h2>
@@ -103,7 +93,7 @@ export default function BaltiyskiyProject() {
         </section>
 
         <nav className="case-next" aria-label="Навигация по проектам">
-          <Link href="/">Вернуться к проектам <ArrowIcon direction="forward" /></Link>
+          <Link href="/#projects">Вернуться к проектам <ArrowIcon direction="forward" /></Link>
         </nav>
       </main>
       <SiteFooter />

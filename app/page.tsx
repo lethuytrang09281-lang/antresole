@@ -38,11 +38,16 @@ export default function Home() {
           </div>
 
           <div className="landing__manifesto">
-            <p>Пространства, собранные от логики плана до точности детали.</p>
-            <span>Antresole / портфолио</span>
+            <p>Дизайн интерьера и архитектура — от планировки до деталей.</p>
           </div>
 
-          <Link className="feature" href="/project/baltiyskiy-99" aria-label="Открыть проект Балтийский 99">
+          <Link className="feature" href="/project/baltiyskiy-99" aria-label="Смотреть проект «Балтийский 99»">
+            <div className="feature__bar">
+              <span className="feature__name">Балтийский 99</span>
+              <span className="feature__meta">99 м²</span>
+              <span className="feature__meta">2022</span>
+              <span className="feature__action">Смотреть проект <ArrowIcon direction="diagonal" /></span>
+            </div>
             <figure className="feature__image">
               <Image
                 src="/images/baltiyskiy/living-hero.webp"
@@ -53,14 +58,6 @@ export default function Home() {
                 sizes="100vw"
               />
             </figure>
-            <div className="feature__marker" aria-hidden="true">+</div>
-            <div className="feature__bar">
-              <span className="feature__number">01</span>
-              <span className="feature__name">Балтийский 99</span>
-              <span>99 м²</span>
-              <span>2022</span>
-              <ArrowIcon direction="diagonal" />
-            </div>
           </Link>
         </section>
 
