@@ -1,31 +1,7 @@
 @font-face {
   font-family: "Manrope";
-  src: url("/fonts/manrope-400.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Manrope";
-  src: url("/fonts/manrope-500.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Manrope";
-  src: url("/fonts/manrope-600.ttf") format("truetype");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Ubuntu Mono";
-  src: url("/fonts/ubuntu-mono-variable.ttf") format("truetype");
-  font-weight: 400 700;
+  src: url("/fonts/manrope-light.woff2") format("woff2");
+  font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
@@ -38,7 +14,7 @@
   --line: #d7d7cf;
   --accent: #f24a16;
   --sans: "Manrope", sans-serif;
-  --mono: "Ubuntu Mono", monospace;
+  --label-size: 0.75rem;
   --page: clamp(0.9rem, 1.6vw, 1.5rem);
   --header: 4.2rem;
 }
@@ -58,7 +34,8 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--sans);
-  font-size: 15px;
+  font-size: 1rem;
+  font-weight: 300;
   line-height: 1.45;
   -webkit-font-smoothing: antialiased;
 }
@@ -110,7 +87,7 @@ dd {
 
 h1,
 h2 {
-  font-weight: 500;
+  font-weight: inherit;
   letter-spacing: -0.035em;
   line-height: 0.96;
   text-wrap: balance;
@@ -190,8 +167,7 @@ h2 {
   align-items: center;
   border-left: 1px solid var(--line);
   padding: 0 var(--page);
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: var(--label-size);
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -208,8 +184,7 @@ h2 {
   align-items: center;
   justify-content: center;
   border-left: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: var(--label-size);
   text-decoration: none;
   text-transform: uppercase;
   transition: background-color 180ms ease-out, color 180ms ease-out;
@@ -288,15 +263,12 @@ h2 {
   min-height: 5.4rem;
   border-top: 1px solid rgb(255 255 255 / 38%);
   padding: 0 var(--page);
-  font-family: var(--mono);
-  font-size: 0.78rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
 .feature__name {
-  font-family: var(--sans);
   font-size: clamp(1.6rem, 3.2vw, 3.6rem);
-  font-weight: 500;
   letter-spacing: -0.035em;
 }
 
@@ -315,10 +287,6 @@ h2 {
 .planning,
 .evidence {
   background-color: var(--paper);
-  background-image:
-    linear-gradient(to right, var(--line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
-  background-size: calc(100vw / 12) calc(100vw / 12);
 }
 
 .method {
@@ -349,8 +317,7 @@ h2 {
   right: 0.75rem;
   bottom: 0.6rem;
   color: var(--accent);
-  font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: var(--label-size);
 }
 
 .method__copy {
@@ -372,7 +339,7 @@ h2 {
   max-width: 46ch;
   margin-top: 2.2rem;
   color: var(--muted);
-  font-size: clamp(0.9rem, 1.15vw, 1.1rem);
+  font-size: clamp(1rem, 1.15vw, 1.1rem);
 }
 
 .method dl {
@@ -385,8 +352,7 @@ h2 {
   grid-template-columns: 2.5rem 1fr;
   padding: 0.7rem 0;
   border-bottom: 1px solid var(--line);
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -416,8 +382,7 @@ h2 {
 .project-index__head p {
   grid-column: 10 / -1;
   padding-bottom: 0.8rem;
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -441,14 +406,12 @@ h2 {
 .project-row__type,
 .project-row__arrow {
   padding-top: 0.55rem;
-  font-family: var(--mono);
-  font-size: 0.76rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
 .project-row__name {
   font-size: clamp(2.8rem, 6.7vw, 7.4rem);
-  font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 0.88;
   text-transform: uppercase;
@@ -490,7 +453,6 @@ a.project-row:hover .project-row__arrow {
   grid-column: 1 / -1;
   padding-top: 1rem;
   font-size: clamp(4.5rem, 15vw, 15rem);
-  font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 0.78;
   white-space: nowrap;
@@ -503,8 +465,7 @@ a.project-row:hover .project-row__arrow {
   min-height: 44px;
   align-items: center;
   gap: 0.4rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: var(--label-size);
   text-decoration: none;
   text-transform: uppercase;
 }
@@ -545,8 +506,7 @@ a.project-row:hover .project-row__arrow {
   min-height: 44px;
   align-items: center;
   gap: 0.45rem;
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -555,8 +515,7 @@ a.project-row:hover .project-row__arrow {
   right: var(--page);
   display: flex;
   gap: clamp(1rem, 3vw, 3rem);
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -597,8 +556,7 @@ a.project-row:hover .project-row__arrow {
 .planning figcaption {
   padding-top: 0.55rem;
   color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -706,8 +664,7 @@ a.project-row:hover .project-row__arrow {
   align-items: center;
   gap: 0.5rem;
   margin-top: 1rem;
-  font-family: var(--mono);
-  font-size: 0.75rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -757,7 +714,6 @@ a.project-row:hover .project-row__arrow {
   border: 1px solid var(--accent);
   background: var(--paper);
   color: var(--accent);
-  font-family: var(--mono);
   font-size: 1.35rem;
   transform: translate(-50%, -50%);
 }
@@ -768,8 +724,7 @@ a.project-row:hover .project-row__arrow {
   gap: 0.8rem;
   align-items: center;
   margin-top: 0.7rem;
-  font-family: var(--mono);
-  font-size: 0.72rem;
+  font-size: var(--label-size);
   text-transform: uppercase;
 }
 
@@ -812,7 +767,6 @@ a.project-row:hover .project-row__arrow {
   justify-content: space-between;
   border-bottom: 1px solid rgb(255 255 255 / 35%);
   font-size: clamp(2.6rem, 7vw, 7rem);
-  font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 0.95;
   text-decoration: none;
@@ -852,7 +806,6 @@ a.project-row:hover .project-row__arrow {
 
   .site-header nav a {
     padding: 0 0.7rem;
-    font-size: 0.68rem;
   }
 
   .landing__wordmark {
@@ -902,13 +855,6 @@ a.project-row:hover .project-row__arrow {
 
   .feature__action {
     margin-left: 0;
-    font-size: 0.72rem;
-  }
-
-  .method,
-  .planning,
-  .evidence {
-    background-size: calc(100vw / 4) calc(100vw / 4);
   }
 
   .method {
@@ -1001,7 +947,7 @@ a.project-row:hover .project-row__arrow {
     bottom: var(--page);
     left: var(--page);
     width: auto;
-    font-size: 0.95rem;
+    font-size: 1rem;
   }
 
   .gallery {
@@ -1064,10 +1010,6 @@ a.project-row:hover .project-row__arrow {
 
   .drawing-reveal__frame img {
     object-position: center;
-  }
-
-  .drawing-reveal__control {
-    font-size: 0.7rem;
   }
 
   .case-next a {
